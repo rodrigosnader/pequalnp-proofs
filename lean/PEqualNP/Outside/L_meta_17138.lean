@@ -1,0 +1,5 @@
+import Mathlib
+import PEqualNP.Defs
+
+theorem PEqualNP.Outside.L_meta_17138 : (∀ (x1 : PEqualNP.CircuitLowerBounds.Circuit), PEqualNP.MetaComplexity.Monotone2 x1 → PEqualNP.MetaComplexity.NestedCover.ReadsBack (26 : ℕ) x1 → (∀ (x4 x5 : Fin (13 : ℕ)), x4 - x5 = (0 : Fin (13 : ℕ)) ∨ x4 - x5 = (1 : Fin (13 : ℕ)) ∨ x4 - x5 = (3 : Fin (13 : ℕ)) ∨ x4 - x5 = (9 : Fin (13 : ℕ)) → x1.eval ((List.ofFn fun (x7 : Fin (13 : ℕ)) => Decidable.decide (x7 = x4)) ++ List.ofFn fun (x7 : Fin (13 : ℕ)) => Decidable.decide (x7 = x5)) = Bool.true) → (∀ (x5 : Finset (Fin (13 : ℕ))), x5.card = (4 : ℕ) → (∀ (x7 : Fin (13 : ℕ)), {x8 ∈ x5 | x8 - x7 = (0 : Fin (13 : ℕ)) ∨ x8 - x7 = (1 : Fin (13 : ℕ)) ∨ x8 - x7 = (3 : Fin (13 : ℕ)) ∨ x8 - x7 = (9 : Fin (13 : ℕ))}.card ≤ (2 : ℕ)) → x1.eval ((List.ofFn fun (x8 : Fin (13 : ℕ)) => Decidable.decide (x8 ∈ x5)) ++ List.ofFn fun (x8 : Fin (13 : ℕ)) => Decidable.decide (∀ x9 ∈ x5, ¬(x9 - x8 = (0 : Fin (13 : ℕ)) ∨ x9 - x8 = (1 : Fin (13 : ℕ)) ∨ x9 - x8 = (3 : Fin (13 : ℕ)) ∨ x9 - x8 = (9 : Fin (13 : ℕ))))) = Bool.false) → (64 : ℕ) ≤ x1.size) := by
+  sorry
